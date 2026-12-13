@@ -4,7 +4,7 @@
 
 🌟Corresponding Author
 
-📄 **[Paper](https://icml.cc/virtual/2026/poster/65335)** | 🌍 **[Project Page](#)** | 💻 **[Code](https://github.com/KHB1698/Crowd4D)**
+📄 **[Paper](https://proceedings.mlr.press/v306/kang26s.html)** | 🎤 **[ICML](https://icml.cc/virtual/2026/poster/65335)** | 🌍 **[Project Page](https://cic.tju.edu.cn/faculty/likun/projects/Crowd4D/)** | 💻 **[Code](https://github.com/KHB1698/Crowd4D)**
 
 ![Crowd4D Teaser](assets/Crowd4D.png)
 
@@ -31,10 +31,15 @@ If you find Crowd4D useful for your research, please cite:
 
 ```bibtex
 @inproceedings{kang2026crowd4d,
-  author = {Hongbo Kang, Tianyi Zhou, Qingyang Yang, Hongwei Wen, Jing Huang, Yu-Kun Lai and Kun Li},
-  title = {Crowd4D: Scene-Aware Monocular 4D Crowd Reconstruction},
-  booktitle = {International Conference on Machine Learning (ICML)},
-  year={2026}
+  title = {{Crowd4D}: Scene-Aware Monocular {4D} Crowd Reconstruction},
+  author = {Kang, Hongbo and Zhou, Tianyi and Yang, Qingyang and Wen, Hongwei and Huang, Jing and Lai, Yu-Kun and Li, Kun},
+  booktitle = {Proceedings of the 43rd International Conference on Machine Learning},
+  pages = {55801--55813},
+  year = {2026},
+  volume = {306},
+  series = {Proceedings of Machine Learning Research},
+  publisher = {PMLR},
+  url = {https://proceedings.mlr.press/v306/kang26s.html}
 }
 ```
 
